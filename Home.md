@@ -1,7 +1,6 @@
-
-Entity: 
+#Entity: 
 Film
 ==========
--filmId(Long),
--filmName(String),
--filmType(String)
+* filmId(Long),
+* filmName(String),
+*  filmType(String)
